@@ -1,0 +1,19 @@
+EL ROBLE COUNTRY / MOLLEBAYA, AREQUIPA
+REFERENCIA / RECONSTRUCCIÓN
+26
+UCSM / Extensión y huellas interiores
+ Imagen satelital aportada
+El lado derecho limita con la vía asfaltada. Las cuatro esquinas
+aproximadas en la captura de 561 × 631 px son (43, 140), (438, 15),
+(530, 518) y (190, 622), con origen arriba a la izquierda.
+Superficie
+Tierra gris ocre con matorral bajo y discontinuo. Dos senderos oblicuos
+atraviesan el interior. Mantener el cauce sinuoso claro, los grupos de
+árboles y las pocas cubiertas pequeñas.
+Escena final ampliada
+En el sistema de la ruta, el acceso corre hacia +Y por X = 0. Vértices del
+modelo redondeados en metros escénicos: (−5, −3), (−71,9, 0,8), (−83,3,
+48,8), (−5, 62,3). El tamaño se amplió respecto a la primera versión.
+EFECTO VERDE
+Contorno fino y relleno translúcido sobre el polígono, sin tapar caminos ni vegetación. Aparece al nombrar el terreno y se
+desvanece antes de Melgar. Omitir los marcadores y textos de la captura.

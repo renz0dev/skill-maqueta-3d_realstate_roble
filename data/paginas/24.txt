@@ -1,0 +1,40 @@
+EL ROBLE COUNTRY / MOLLEBAYA, AREQUIPA
+MAQUETA 3D / VERIFICACIÓN
+24
+Cómo comprobar la reconstrucción del terreno
+01 Relieve y suelo
+Sustituir la cubierta plana de césped de
+terreno() por una malla de tierra seca. Usar
+tonos arena, gris cálido y marrón. Dar
+relieve local a rodadas y bordes, y una
+pendiente más amplia hacia la ciudad.
+CONTROL VISUAL
+Desde J debe verse la ciudad por encima
+de las hileras. Desde B debe dominar el
+paso longitudinal.
+02 Vía y límites
+Adaptar camino() para distinguir asfalto,
+berma y afirmado irregular. En piezas.py,
+crear variantes de roca blanca, muro
+modular, malla, poste con crucetas y panel
+de dos caras. Registrar las piezas nuevas
+en REGISTRO.
+CONTROL VISUAL
+Verificar en cada toma que todo el ancho
+del camino esté libre de montículos, rocas
+y escombros, desde el grifo hasta el
+proyecto.
+03 Cámara y escala
+En Blender, usar Z para la altura. Orientar
+el eje local Y hacia el fondo de cada toma
+de prueba. En formato vertical 9:16,
+empezar con 30–32 mm y apertura 2 para
+conservar el contexto. Ajustar con las fotos
+a la vista.
+CONTROL VISUAL
+Comprobar el giro de la UCSM, el cartel a
+la derecha del terreno, el muro al invertir
+la vista y la silueta de los cerros.
+LÍMITE DE PRECISIÓN / ESTADO FOTOGRAFIADO
+Mantener los pasos interiores de tierra. El pórtico, los adoquines, las bermas verdes y los juegos figuran como propuestas.
+Para reproducir linderos, cotas y pendientes exactas se necesita un plano topográfico con escala y vértices.

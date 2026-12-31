@@ -1,0 +1,33 @@
+EL ROBLE COUNTRY / MOLLEBAYA, AREQUIPA
+PLANO / MODELO 3D
+30
+261 lotes en 13 manzanas / Planta de la maqueta
+A
+B
+C
+D
+E
+F
+G
+H
+I
+J
+K
+L
+ M
+Entrada abajo / Parque en verde claro
+Las divisiones blancas corresponden a límites entre celdas. Las franjas arena permiten el
+paso entre bloques. La escala corresponde al modelo esquemático.
+Recuento por manzana
+A 7 B 5 C 25 D 20 E 35 F 20 G 11
+H 14 I 28 J 26 K 11 L 49 M 10
+Sistema local en metros
+X aumenta a la derecha, Y hacia el fondo y Z hacia arriba. El origen queda en la entrada,
+entre A y B. El conjunto abarca unos 251 m de ancho máximo y 364 m de fondo. La
+parcela ocupa solo parte de ese rectángulo.
+Comprobación
+El brazo superior derecho tiene menos profundidad que el izquierdo. El sector central de
+acceso es más estrecho. Una vivienda por celda únicamente en la proyección futura.
+DATOS DEL DIBUJO
+Los 261 lotes corresponden al modelo, sin numeración registral. El CSV adjunto contiene los límites rectangulares de cada
+celda en metros locales. La página 31 permite reconstruirlos sin extraer el archivo.

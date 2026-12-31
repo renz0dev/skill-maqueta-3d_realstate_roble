@@ -1,0 +1,24 @@
+EL ROBLE COUNTRY / MOLLEBAYA, AREQUIPA
+RUTA / STREET VIEW
+06
+La recta del cactus y las piedras grandes
+PARTE2_DEL_CAMINO.png · Google Street View, marzo de 2025
+El cactus inclinado detrás de la malla diferencia esta recta del tramo inicial con tierra acumulada.
+IZQUIERDA
+El muro gris claro continúa, ya sin
+grandes rótulos en primer plano. Una
+banda verde discontinua contiene
+cascotes blancos y una roca oscura.
+DERECHA
+Un cactus ramificado sobresale junto a
+bloques angulosos. Detrás se ven una
+estructura metálica abierta y un
+depósito oscuro elevado.
+AL FRENTE
+La calzada de tierra se despeja. Hay
+surcos longitudinales muy suaves. Un
+cable bajo forma una curva entre postes
+espaciados.
+PARA LA MAQUETA 3D / CONTINUIDAD DEL CAMINO
+Bajar la altura aparente del muro hacia el punto de fuga. Mantener la transparencia de la malla para que el cactus, la piedra
+clara y las estructuras del fondo se distingan en planos sucesivos.

@@ -1,0 +1,23 @@
+EL ROBLE COUNTRY / MOLLEBAYA, AREQUIPA
+PRODUCCIÓN / MAQUETA 3D
+45
+Instrucción para continuar en otro chat
+Encargo listo para copiar
+Recrea Residencial El Roble Country en maqueta 3D a partir de este documento. Empieza con el recorrido de la página 25.
+Consulta las fotos de las páginas 2–23 y las referencias de las páginas 26–33. Reproduce la planta de la página 30 usando los
+datos de la 31.
+Verificación antes de animar
+Muestra una vista cenital de las 13 manzanas, cuenta 261 celdas y comprueba el parque. Revisa el giro sin poste, el tamaño de la
+UCSM, los tres campos de Melgar, la entrada y el perfil de montaña. Compara tus pruebas con las páginas 35–39.
+Entrega
+Mantén el suelo actual hasta la construcción del pórtico. Después muestra la propuesta futura con una vivienda por celda. Aplica las
+cámaras de la página 40. Escoge la versión limpia o el montaje con voz según el pedido. No arrastres datos de campaña sin
+confirmación.
+Fuentes y archivos dentro del PDF
+Dossier original limitado a las páginas 1–8, 12 PNG de recorrido con un duplicado, croquis, referencias satelitales y de arquitectura,
+guía comercial actualizada y dos cortes de video. Adjuntos internos: lotes.csv, locucion.srt y maqueta-3d.zip. Abrir desde el panel
+de adjuntos de un lector compatible.
+INDEPENDENCIA DEL DOCUMENTO
+Si el lector no admite adjuntos, las páginas 25–44 contienen las indicaciones, datos y fotogramas esenciales. El ZIP incluye
+la habilidad y sus plantillas. Las voces originales, los MP4 completos y las aplicaciones de renderizado se conservan
+aparte.

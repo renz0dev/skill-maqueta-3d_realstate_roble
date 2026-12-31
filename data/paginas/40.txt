@@ -1,0 +1,19 @@
+EL ROBLE COUNTRY / MOLLEBAYA, AREQUIPA
+PRODUCCIÓN / MAQUETA 3D
+40
+Cómo reproducir los movimientos de cámara
+00–22 s Acceso y referencias
+Comenzar alto sobre la avenida. Acercar la cámara al vehículo, girar hacia el camino y elevarla con suavidad. Sobre la UCSM subir
+de 63 a 105 unidades escénicas con lente virtual de 23 mm. En Melgar, usar 22 mm y mantener el auto cerca del margen inferior.
+22–39 s Vuelo sobre el terreno
+Seguir la llegada. Entre 26 y 29 s subir de 51 a 325 m. Entre 29 y 36 s usar 27 mm, con posición inicial (13, −58, 325) y objetivo (15,
+138, 0). Terminar en (13, 0, 325) mirando a (19, 171, 0). El arco se desplaza 15 m hacia la izquierda a mitad del vuelo.
+39–61 s Cambio de estado
+La cámara del pórtico tiene origen independiente. Pasar de una vista oblicua a frontal y acercarse por la hoja izquierda. De 51 a 61
+s, usar el sistema del plano y viajar de (−8, −30, 354) a (27, 35, 330) con 28 mm.
+61–87 s Residencial
+Desplazarse por la calle a X = 13,5 m. Ascender hacia los techos. Orbitar el parque alrededor de (−3,64, 244) a 18 m de radio.
+Terminar mirando desde (0, −69, 366) hacia (16, 145, 0).
+INTERPOLACIÓN
+Usar un avance normalizado de 0 a 1. Mezclar 32 % lineal con 68 % de curva suave 3u² − 2u³. En cambios de plano,
+fundidos cortos de ocho fotogramas. La base usa 30 fps y lente virtual con referencia vertical de 36 mm.

@@ -1,0 +1,355 @@
+{
+ "titulo": "If you dig four holes in your backyard",
+ "autor": "Daniel · @danielg_49",
+ "fps": 24,
+ "voz": {
+  "motor": "kokoro",
+  "voz": "am_michael",
+  "velocidad": 1.0
+ },
+ "mundo": [
+  {
+   "id": "suelo",
+   "tipo": "terreno",
+   "ancho": 14,
+   "fondo": 11,
+   "prof": 7
+  },
+  {
+   "id": "casa",
+   "tipo": "casa",
+   "pos": [
+    -1.5,
+    2.6,
+    0
+   ],
+   "col": "rosa"
+  },
+  {
+   "id": "arbol1",
+   "tipo": "arbol",
+   "pos": [
+    5.0,
+    3.0,
+    0
+   ],
+   "altura": 3.4,
+   "seed": 1
+  },
+  {
+   "id": "arbol2",
+   "tipo": "arbol",
+   "pos": [
+    -5.4,
+    -0.2,
+    0
+   ],
+   "altura": 2.8,
+   "seed": 4
+  },
+  {
+   "id": "valla",
+   "tipo": "valla",
+   "pos": [
+    3.0,
+    0.9,
+    0
+   ],
+   "largo": 6.0
+  },
+  {
+   "id": "nube1",
+   "tipo": "nube",
+   "pos": [
+    -6,
+    5,
+    9
+   ],
+   "tam": 1.4
+  },
+  {
+   "id": "nube2",
+   "tipo": "nube",
+   "pos": [
+    7,
+    9,
+    11
+   ],
+   "tam": 1.1
+  }
+ ],
+ "escenas": [
+  {
+   "texto": "If you dig four holes in your backyard…",
+   "camara": {
+    "desde": [
+     9,
+     -18,
+     8
+    ],
+    "hasta": [
+     6.5,
+     -17,
+     7
+    ],
+    "mira": [
+     1,
+     0,
+     1.0
+    ],
+    "lente": 32
+   },
+   "objetos": [
+    {
+     "id": "dani",
+     "tipo": "persona",
+     "pos": [
+      2.2,
+      -1.2,
+      0
+     ],
+     "camiseta": "naranja",
+     "aparece": 0.0
+    }
+   ],
+   "acciones": [
+    {
+     "id": "dani",
+     "accion": "saludar",
+     "t": 0.5,
+     "dur": 1.4
+    }
+   ]
+  },
+  {
+   "texto": "One, two, three, four. Real deep ones.",
+   "camara": {
+    "desde": [
+     -6,
+     -13,
+     12
+    ],
+    "hasta": [
+     6,
+     -14,
+     12
+    ],
+    "mira": [
+     0,
+     -1,
+     0
+    ],
+    "lente": 36
+   },
+   "objetos": [
+    {
+     "id": "ag1",
+     "tipo": "agujero",
+     "pos": [
+      -4.5,
+      -2.2,
+      0
+     ],
+     "r": 0.8,
+     "prof": 3.2,
+     "corte_y": -5.5,
+     "aparece": 0.3
+    },
+    {
+     "id": "ag2",
+     "tipo": "agujero",
+     "pos": [
+      -1.5,
+      -2.2,
+      0
+     ],
+     "r": 0.8,
+     "prof": 3.2,
+     "corte_y": -5.5,
+     "aparece": 0.8
+    },
+    {
+     "id": "ag3",
+     "tipo": "agujero",
+     "pos": [
+      1.5,
+      -2.2,
+      0
+     ],
+     "r": 0.8,
+     "prof": 3.2,
+     "corte_y": -5.5,
+     "aparece": 1.3
+    },
+    {
+     "id": "ag4",
+     "tipo": "agujero",
+     "pos": [
+      4.5,
+      -2.2,
+      0
+     ],
+     "r": 0.8,
+     "prof": 3.2,
+     "corte_y": -5.5,
+     "aparece": 1.8
+    }
+   ],
+   "acciones": [
+    {
+     "id": "dani",
+     "accion": "andar",
+     "t": 0.2,
+     "dur": 2.0,
+     "a": [
+      0.5,
+      -0.2,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "texto": "Underground, the dirt is left hollow…",
+   "camara": {
+    "desde": [
+     4,
+     -19,
+     8
+    ],
+    "hasta": [
+     0,
+     -21,
+     -2.5
+    ],
+    "mira": [
+     0,
+     0,
+     0.5
+    ],
+    "mira_hasta": [
+     0,
+     0,
+     -3.0
+    ],
+    "lente": 30
+   },
+   "objetos": [
+    {
+     "id": "hueco",
+     "tipo": "cueva",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "ancho": 11.5,
+     "alto": 2.7,
+     "prof": 3.5,
+     "corte_y": -5.5,
+     "aparece": 1.6
+    }
+   ],
+   "acciones": [
+    {
+     "id": "dani",
+     "accion": "mirar",
+     "t": 0.1,
+     "dur": 0.4,
+     "a": [
+      0,
+      -9,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "texto": "and your whole house sinks.",
+   "camara": {
+    "orbita": {
+     "centro": [
+      0,
+      0,
+      1.5
+     ],
+     "radio": 17,
+     "desde": -75,
+     "hasta": -45,
+     "altura": 3.5,
+     "altura_hasta": 8
+    },
+    "mira": [
+     -1,
+     1.5,
+     1.2
+    ],
+    "lente": 36
+   },
+   "objetos": [
+    {
+     "id": "nube_polvo",
+     "tipo": "polvo",
+     "pos": [
+      -1.5,
+      2.6,
+      0.4
+     ],
+     "tam": 1.8,
+     "aparece": 0.0
+    },
+    {
+     "id": "ex",
+     "tipo": "exclamacion",
+     "pos": [
+      2.2,
+      -0.6,
+      2.4
+     ],
+     "aparece": 0.9
+    }
+   ],
+   "acciones": [
+    {
+     "id": "casa",
+     "accion": "temblar",
+     "t": 0.1,
+     "dur": 0.8,
+     "fuerza": 0.06
+    },
+    {
+     "id": "casa",
+     "accion": "hundir",
+     "t": 0.9,
+     "dur": 1.6,
+     "metros": 2.2
+    },
+    {
+     "id": "casa",
+     "accion": "inclinar",
+     "t": 0.9,
+     "dur": 1.6,
+     "grados_x": 14,
+     "grados_y": -8
+    },
+    {
+     "id": "nube_polvo",
+     "accion": "explotar",
+     "t": 0.9,
+     "dur": 1.4
+    },
+    {
+     "id": "dani",
+     "accion": "sorprenderse",
+     "t": 0.7,
+     "dur": 1.6
+    }
+   ]
+  }
+ ],
+ "ambiente": "atardecer",
+ "miniatura": 0.8,
+ "subtitulos": {
+  "estilo": "maqueta"
+ }
+}

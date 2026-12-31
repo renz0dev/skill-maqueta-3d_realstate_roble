@@ -1,0 +1,705 @@
+[
+ {
+  "id": "P02",
+  "paginas": [
+   2
+  ],
+  "grupo": "01_entorno_recorrido",
+  "estado": "observado",
+  "contenido": "El grifo rojo a la derecha de la avenida",
+  "uso": "Reconocer cubierta y tótem PECSA",
+  "segundo": null,
+  "tamano": "1917×862",
+  "ruta": "references/imagenes/01_entorno_recorrido/P02.jpg",
+  "sha256": "399b47150e37985da1a2a8284b63e2acd7cede4b15be3022b2a47a3644dc4bfb"
+ },
+ {
+  "id": "P03",
+  "paginas": [
+   3
+  ],
+  "grupo": "01_entorno_recorrido",
+  "estado": "observado",
+  "contenido": "La vista que permite reconocer la avenida",
+  "uso": "Alinear asfalto y frente del grifo",
+  "segundo": null,
+  "tamano": "1917×860",
+  "ruta": "references/imagenes/01_entorno_recorrido/P03.jpg",
+  "sha256": "12fa1643ece54a7375ea6fb97abb7ff5829e1fce770891d2f8eb88125ce2c8ac"
+ },
+ {
+  "id": "P04",
+  "paginas": [
+   4
+  ],
+  "grupo": "01_entorno_recorrido",
+  "estado": "observado",
+  "contenido": "El desvío junto al panel verde de la UCSM",
+  "uso": "Despejar el giro izquierdo frente a PECSA",
+  "segundo": null,
+  "tamano": "1917×852",
+  "ruta": "references/imagenes/01_entorno_recorrido/P04.jpg",
+  "sha256": "8fe1603a767166434f173fb68429c3c6e523b6bfc07c4f89685afb5d7b3d0dc5"
+ },
+ {
+  "id": "P05",
+  "paginas": [
+   5
+  ],
+  "grupo": "01_entorno_recorrido",
+  "estado": "observado",
+  "contenido": "Entre el muro universitario y la malla",
+  "uso": "Orientar muro UCSM y cerco",
+  "segundo": null,
+  "tamano": "1917×857",
+  "ruta": "references/imagenes/01_entorno_recorrido/P05.jpg",
+  "sha256": "f122a1e2caed6c1e4220abc5f86fba7f93292b54e744331f450be16d00ff2fda"
+ },
+ {
+  "id": "P06",
+  "paginas": [
+   6
+  ],
+  "grupo": "01_entorno_recorrido",
+  "estado": "observado",
+  "contenido": "La recta del cactus y las piedras grandes",
+  "uso": "Situar cactus y rocas fuera del paso",
+  "segundo": null,
+  "tamano": "1915×856",
+  "ruta": "references/imagenes/01_entorno_recorrido/P06.jpg",
+  "sha256": "551c3fb4d248d52d765a87caadcdeae1ddcfb106118ff005d4fe039d3ea4bf29"
+ },
+ {
+  "id": "P07",
+  "paginas": [
+   7
+  ],
+  "grupo": "01_entorno_recorrido",
+  "estado": "observado",
+  "contenido": "El transformador y las rodadas húmedas",
+  "uso": "Distinguir poste lateral y huellas húmedas",
+  "segundo": null,
+  "tamano": "1917×855",
+  "ruta": "references/imagenes/01_entorno_recorrido/P07.jpg",
+  "sha256": "3ca1e35aa93e596e8fb43fc828a51496f2a23b9f031e265947139b4b92a7af07"
+ },
+ {
+  "id": "P08",
+  "paginas": [
+   8
+  ],
+  "grupo": "01_entorno_recorrido",
+  "estado": "observado",
+  "contenido": "El muro izquierdo da paso al ladrillo",
+  "uso": "Resolver transición del muro a ladrillo",
+  "segundo": null,
+  "tamano": "1917×856",
+  "ruta": "references/imagenes/01_entorno_recorrido/P08.jpg",
+  "sha256": "df7fdddb966dc9255f7d36caf293417f37a761376d9097a693803ab61cbb0d24"
+ },
+ {
+  "id": "P09",
+  "paginas": [
+   9
+  ],
+  "grupo": "01_entorno_recorrido",
+  "estado": "observado",
+  "contenido": "La apertura hacia los campos",
+  "uso": "Abrir campo visual hacia cultivos",
+  "segundo": null,
+  "tamano": "1917×1012",
+  "ruta": "references/imagenes/01_entorno_recorrido/P09.jpg",
+  "sha256": "d9586148c5d3acc75880eabfd011fee07cd2f65b112f752564a27d2e0b1195eb"
+ },
+ {
+  "id": "P10",
+  "paginas": [
+   10
+  ],
+  "grupo": "01_entorno_recorrido",
+  "estado": "observado",
+  "contenido": "La ruina de tierra junto al camino",
+  "uso": "Reconocer muros ocres antes del cruce",
+  "segundo": null,
+  "tamano": "1917×1012",
+  "ruta": "references/imagenes/01_entorno_recorrido/P10.jpg",
+  "sha256": "bbbb375800869bdd2516180b06674f0fb9baacd4b37a58f7b7720e4ee9189b81"
+ },
+ {
+  "id": "P11",
+  "paginas": [
+   11
+  ],
+  "grupo": "01_entorno_recorrido",
+  "estado": "observado",
+  "contenido": "El cruce al terminar el cerco alto",
+  "uso": "Alinear cierre y vía transversal",
+  "segundo": null,
+  "tamano": "1917×1017",
+  "ruta": "references/imagenes/01_entorno_recorrido/P11.jpg",
+  "sha256": "179c557716dd40913e69d88367fbff906107954398c5e954352bb16a7a6a1869"
+ },
+ {
+  "id": "P12",
+  "paginas": [
+   12,
+   13
+  ],
+  "grupo": "01_entorno_recorrido",
+  "estado": "observado",
+  "contenido": "La última vista del camino de tierra",
+  "uso": "Cerrar la secuencia en la cresta, corte de p. 13",
+  "segundo": null,
+  "tamano": "1917×1015",
+  "ruta": "references/imagenes/01_entorno_recorrido/P12.jpg",
+  "sha256": "885062367b060fbc6aaddb422fe36141a352677b7e1ddbd132d6a37337cc7383"
+ },
+ {
+  "id": "P14",
+  "paginas": [
+   14
+  ],
+  "grupo": "01_entorno_recorrido",
+  "estado": "referencia",
+  "contenido": "La vía de acceso entre los terrenos vecinos",
+  "uso": "Orientar acceso y vecinos sin medir distancias",
+  "segundo": null,
+  "tamano": "737×555",
+  "ruta": "references/imagenes/01_entorno_recorrido/P14.jpg",
+  "sha256": "8fe348459c56bf1d099c11123cf036026c6aa7eb0751318dc13e2dd53449d267"
+ },
+ {
+  "id": "P15",
+  "paginas": [
+   15
+  ],
+  "grupo": "03_distribucion_geometria",
+  "estado": "referencia",
+  "contenido": "Las trece manzanas forman una T irregular",
+  "uso": "Contrastar brazos, cuello y frente A–B",
+  "segundo": null,
+  "tamano": "662×611",
+  "ruta": "references/imagenes/03_distribucion_geometria/P15.jpg",
+  "sha256": "0ea91e1b9db5b573b7a0ea86c05dd8d2f5b38097bc9453b8bea21e0322acf3e9"
+ },
+ {
+  "id": "P16",
+  "paginas": [
+   1,
+   13,
+   16
+  ],
+  "grupo": "02_terreno_fotografiado",
+  "estado": "observado",
+  "contenido": "La fachada abierta sobre la pista",
+  "uso": "Comprobar cartel, pista derecha y piedras a izquierda",
+  "segundo": null,
+  "tamano": "4080×2304",
+  "ruta": "references/imagenes/02_terreno_fotografiado/P16.jpg",
+  "sha256": "0ec0b7b39d7438704813a90e097d93ea548c251fce9e51055c321e97ad056b08"
+ },
+ {
+  "id": "P17",
+  "paginas": [
+   17
+  ],
+  "grupo": "02_terreno_fotografiado",
+  "estado": "observado",
+  "contenido": "El mismo cartel visto desde el otro lado",
+  "uso": "Contrastar reverso del cartel y perfil del acceso",
+  "segundo": null,
+  "tamano": "4080×2304",
+  "ruta": "references/imagenes/02_terreno_fotografiado/P17.jpg",
+  "sha256": "a3fba1333b81f89edff32098814c7de774237621cf5f7d60cae4d65ae4b5b1d9"
+ },
+ {
+  "id": "P18",
+  "paginas": [
+   18
+  ],
+  "grupo": "02_terreno_fotografiado",
+  "estado": "observado",
+  "contenido": "Manzana B y eje longitudinal",
+  "uso": "Alinear estaca y eje desde B",
+  "segundo": null,
+  "tamano": "4080×2304",
+  "ruta": "references/imagenes/02_terreno_fotografiado/P18.jpg",
+  "sha256": "0b0c888a5c05e9c7d21400c3977a527aa86014acfecb99c6a30348cac4f5d204"
+ },
+ {
+  "id": "P19",
+  "paginas": [
+   19
+  ],
+  "grupo": "02_terreno_fotografiado",
+  "estado": "observado",
+  "contenido": "Vista de regreso hacia el ingreso",
+  "uso": "Invertir vista y comprobar muro izquierdo",
+  "segundo": null,
+  "tamano": "1280×722",
+  "ruta": "references/imagenes/02_terreno_fotografiado/P19.jpg",
+  "sha256": "7422d2a3fa9b083080b2fffddc5e6ffa19769545e66db1ff692b979bf6804e9d"
+ },
+ {
+  "id": "P20",
+  "paginas": [
+   20
+  ],
+  "grupo": "02_terreno_fotografiado",
+  "estado": "observado",
+  "contenido": "El quiebre de las hileras en G",
+  "uso": "Comparar vértice de piedras en G",
+  "segundo": null,
+  "tamano": "1280×722",
+  "ruta": "references/imagenes/02_terreno_fotografiado/P20.jpg",
+  "sha256": "471520f3b8fa9248ea4c40f3955650489bcd27fac33b231d48f9aaffb8e38f6c"
+ },
+ {
+  "id": "P21",
+  "paginas": [
+   21
+  ],
+  "grupo": "02_terreno_fotografiado",
+  "estado": "observado",
+  "contenido": "La vista de la ciudad desde J",
+  "uso": "Mantener ciudad visible sobre hileras de J",
+  "segundo": null,
+  "tamano": "1280×722",
+  "ruta": "references/imagenes/02_terreno_fotografiado/P21.jpg",
+  "sha256": "036dbbe65d5a4513d0ccf80a6b2a2ab82a6dfc121cf8ab4bf2bfdb58cccc839b"
+ },
+ {
+  "id": "P22",
+  "paginas": [
+   22
+  ],
+  "grupo": "02_terreno_fotografiado",
+  "estado": "observado",
+  "contenido": "El descenso hacia el sector de L",
+  "uso": "Interpretar descenso sin medirlo, L atribuida",
+  "segundo": null,
+  "tamano": "1280×722",
+  "ruta": "references/imagenes/02_terreno_fotografiado/P22.jpg",
+  "sha256": "3dfa061fa5e13daf98a4503d1b18167a069be85d084cecd60e7ca502a93c62f8"
+ },
+ {
+  "id": "P23",
+  "paginas": [
+   23
+  ],
+  "grupo": "02_terreno_fotografiado",
+  "estado": "observado",
+  "contenido": "La esquina superior de J y la torre",
+  "uso": "Verificar torre y horizonte desde J",
+  "segundo": null,
+  "tamano": "1280×722",
+  "ruta": "references/imagenes/02_terreno_fotografiado/P23.jpg",
+  "sha256": "b76104680a050e6d60d517d62e6d614874473b22072ae06f564b36f1dbcfbea1"
+ },
+ {
+  "id": "P26",
+  "paginas": [
+   26
+  ],
+  "grupo": "01_entorno_recorrido",
+  "estado": "referencia",
+  "contenido": "UCSM / Extensión y huellas interiores",
+  "uso": "Ajustar silueta seca y efecto verde UCSM",
+  "segundo": null,
+  "tamano": "561×631",
+  "ruta": "references/imagenes/01_entorno_recorrido/P26.png",
+  "sha256": "dad8e21416e28333c2dddc4c3f642d21904bea6fd77e1099a35649ac9d0b8234"
+ },
+ {
+  "id": "P27",
+  "paginas": [
+   27
+  ],
+  "grupo": "01_entorno_recorrido",
+  "estado": "referencia",
+  "contenido": "Melgar / Planta del complejo deportivo",
+  "uso": "Alinear tres canchas y estacionamiento de Melgar",
+  "segundo": null,
+  "tamano": "570×420",
+  "ruta": "references/imagenes/01_entorno_recorrido/P27.png",
+  "sha256": "d7c2a176b6dede608b37f3ca06eab91348c9ee9c18bb9d3e3d61eaadf919d4f5"
+ },
+ {
+  "id": "P28",
+  "paginas": [
+   28
+  ],
+  "grupo": "01_entorno_recorrido",
+  "estado": "referencia",
+  "contenido": "Melgar / Vista oblicua desde el camino",
+  "uso": "Contrastar cerco, porterías y edificio rojinegro de Melgar",
+  "segundo": null,
+  "tamano": "1360×907",
+  "ruta": "references/imagenes/01_entorno_recorrido/P28.png",
+  "sha256": "3e75ff5c9135a9250080000269aa2950f87a39905580463a278859af5795f36b"
+ },
+ {
+  "id": "P29",
+  "paginas": [
+   29
+  ],
+  "grupo": "03_distribucion_geometria",
+  "estado": "referencia",
+  "contenido": "Plano aportado / Manzanas A a M",
+  "uso": "Verificar corredores y parque, sin interpretar colores",
+  "segundo": null,
+  "tamano": "706×978",
+  "ruta": "references/imagenes/03_distribucion_geometria/P29.png",
+  "sha256": "7423d8164172234a5bbb170716303f25dd25f50ae5e35d3f00fdf43f8860bbe0"
+ },
+ {
+  "id": "P30",
+  "paginas": [
+   30
+  ],
+  "grupo": "03_distribucion_geometria",
+  "estado": "modelo",
+  "contenido": "261 lotes en 13 manzanas / Planta de la maqueta",
+  "uso": "Superponer planta cenital y revisar recuento por manzana",
+  "segundo": null,
+  "tamano": "vector",
+  "ruta": "references/imagenes/03_distribucion_geometria/P30.pdf",
+  "sha256": "3620056c22ab577db689add4b71a248831d565c36e5a6924827469c35f08f03d"
+ },
+ {
+  "id": "P31",
+  "paginas": [
+   31
+  ],
+  "grupo": "03_distribucion_geometria",
+  "estado": "modelo",
+  "contenido": "Cómo generar cada lote a partir de 20 rectángulos",
+  "uso": "Auditar subdivisión, contorno y parque",
+  "segundo": null,
+  "tamano": "vector",
+  "ruta": "references/imagenes/03_distribucion_geometria/P31.pdf",
+  "sha256": "215e112aa9f187ea6a295a068c734aca736ac0accc60061db152a91ea421f8aa"
+ },
+ {
+  "id": "P32",
+  "paginas": [
+   32
+  ],
+  "grupo": "01_entorno_recorrido",
+  "estado": "referencia",
+  "contenido": "Relieve / La ciudad y los tres volcanes",
+  "uso": "Comparar bruma y silueta sin trasladar cultivos",
+  "segundo": null,
+  "tamano": "775×480",
+  "ruta": "references/imagenes/01_entorno_recorrido/P32.png",
+  "sha256": "bba853e967a186c99c717a8572e89b501357a9cd2973a08a1bc0b4239d2b916b"
+ },
+ {
+  "id": "P33",
+  "paginas": [
+   33
+  ],
+  "grupo": "04_referencias_arquitectonicas",
+  "estado": "futuro",
+  "contenido": "Pórtico de ingreso / Referencia de diseño",
+  "uso": "Revisar lamas, emblema y luz del pórtico futuro",
+  "segundo": null,
+  "tamano": "2172×724",
+  "ruta": "references/imagenes/04_referencias_arquitectonicas/P33.png",
+  "sha256": "cc28a14ad6b79b7746fad1e0f7669ffcf940e9022c95c12b8dd3c28d17abbc84"
+ },
+ {
+  "id": "P35a",
+  "paginas": [
+   35
+  ],
+  "grupo": "05_resultado_3d",
+  "estado": "modelo",
+  "contenido": "Recorrido en vehículo · 07 s / PECSA",
+  "uso": "Verificar SUV azul y grifo derecho",
+  "segundo": 7.0,
+  "tamano": "540×960",
+  "ruta": "references/imagenes/05_resultado_3d/P35a.jpg",
+  "sha256": "57b390514f750cb82c6650c165c06188b53f1b4ace87624fb0746c344d6c8080"
+ },
+ {
+  "id": "P35b",
+  "paginas": [
+   35
+  ],
+  "grupo": "05_resultado_3d",
+  "estado": "modelo",
+  "contenido": "Recorrido en vehículo · 10 s / Giro despejado",
+  "uso": "Mantener boca libre de postes",
+  "segundo": 10.0,
+  "tamano": "540×960",
+  "ruta": "references/imagenes/05_resultado_3d/P35b.jpg",
+  "sha256": "e0b0946914c5bb77b8a7d9b33a321294bbea6eef6aaa95ced4e0fc786c05b30c"
+ },
+ {
+  "id": "P35c",
+  "paginas": [
+   35
+  ],
+  "grupo": "05_resultado_3d",
+  "estado": "modelo",
+  "contenido": "Recorrido en vehículo · 14 s / UCSM",
+  "uso": "Comprobar extensión del resaltado",
+  "segundo": 14.0,
+  "tamano": "540×960",
+  "ruta": "references/imagenes/05_resultado_3d/P35c.jpg",
+  "sha256": "4ddf4f57ca65a54ece2aa92cbfabfe616b900d902e7d720592be8abef4b6cc59"
+ },
+ {
+  "id": "P35d",
+  "paginas": [
+   35
+  ],
+  "grupo": "05_resultado_3d",
+  "estado": "modelo",
+  "contenido": "Recorrido en vehículo · 19 s / Melgar",
+  "uso": "Contar tres canchas y revisar escala",
+  "segundo": 19.0,
+  "tamano": "540×960",
+  "ruta": "references/imagenes/05_resultado_3d/P35d.jpg",
+  "sha256": "5c5ac436a174705142a4de2036d16fffa0432ce07b27b76cbe6b73547ed84d23"
+ },
+ {
+  "id": "P36a",
+  "paginas": [
+   36
+  ],
+  "grupo": "05_resultado_3d",
+  "estado": "modelo",
+  "contenido": "Del ingreso al panorama · 23,5 s / Cartel",
+  "uso": "Comparar detención fuera de calzada",
+  "segundo": 23.5,
+  "tamano": "540×960",
+  "ruta": "references/imagenes/05_resultado_3d/P36a.jpg",
+  "sha256": "5f06f0ea60c4e6cea50281a18b4b6dfb15f0bce5cc159911effbda9dac0f0194"
+ },
+ {
+  "id": "P36b",
+  "paginas": [
+   36
+  ],
+  "grupo": "05_resultado_3d",
+  "estado": "modelo",
+  "contenido": "Del ingreso al panorama · 25,5 s / Ascenso",
+  "uso": "Verificar ascenso desde el ingreso",
+  "segundo": 25.5,
+  "tamano": "540×960",
+  "ruta": "references/imagenes/05_resultado_3d/P36b.jpg",
+  "sha256": "bc8a1c2bc3066385562bd3faa0110a3195476de633782c4f2aad9a1350bb9880"
+ },
+ {
+  "id": "P36c",
+  "paginas": [
+   36
+  ],
+  "grupo": "05_resultado_3d",
+  "estado": "modelo",
+  "contenido": "Del ingreso al panorama · 32 s / Cuatro hectáreas",
+  "uso": "Comparar silueta completa en vuelo",
+  "segundo": 32.0,
+  "tamano": "540×960",
+  "ruta": "references/imagenes/05_resultado_3d/P36c.jpg",
+  "sha256": "abc26ee4e52286566adef819e8254469713c535ec89fd24670c11e81faa3ed8d"
+ },
+ {
+  "id": "P36d",
+  "paginas": [
+   36
+  ],
+  "grupo": "05_resultado_3d",
+  "estado": "modelo",
+  "contenido": "Del ingreso al panorama · 37 s / Horizonte",
+  "uso": "Revisar transición de suelo a montañas",
+  "segundo": 37.0,
+  "tamano": "540×960",
+  "ruta": "references/imagenes/05_resultado_3d/P36d.jpg",
+  "sha256": "379345ca20d55fc22af952781891b1fbf1ab1254641c31203adcb608910e31d9"
+ },
+ {
+  "id": "P37a",
+  "paginas": [
+   37
+  ],
+  "grupo": "05_resultado_3d",
+  "estado": "futuro",
+  "contenido": "Construcción del pórtico · 41 s / Carga",
+  "uso": "Revisar maquinaria inicial",
+  "segundo": 41.0,
+  "tamano": "540×960",
+  "ruta": "references/imagenes/05_resultado_3d/P37a.jpg",
+  "sha256": "6bfa9c8438218319bd8ebcae2384a69c1ea26347c2f1f91bcf8c681fc683d00f"
+ },
+ {
+  "id": "P37b",
+  "paginas": [
+   37
+  ],
+  "grupo": "05_resultado_3d",
+  "estado": "futuro",
+  "contenido": "Construcción del pórtico · 44 s / Estructura",
+  "uso": "Alinear pilares y viga",
+  "segundo": 44.0,
+  "tamano": "540×960",
+  "ruta": "references/imagenes/05_resultado_3d/P37b.jpg",
+  "sha256": "a0d1b414fc461a2be17b111961dc9db2aca1cfc502df8797baa97c5819c59d1d"
+ },
+ {
+  "id": "P37c",
+  "paginas": [
+   37
+  ],
+  "grupo": "05_resultado_3d",
+  "estado": "futuro",
+  "contenido": "Construcción del pórtico · 48 s / Fachada",
+  "uso": "Contrastar frente terminado con P33",
+  "segundo": 48.0,
+  "tamano": "540×960",
+  "ruta": "references/imagenes/05_resultado_3d/P37c.jpg",
+  "sha256": "82963f6088b020b2b1145d6482fcc6ab132305b2349fda75397f1feb11118c88"
+ },
+ {
+  "id": "P37d",
+  "paginas": [
+   37
+  ],
+  "grupo": "05_resultado_3d",
+  "estado": "futuro",
+  "contenido": "Construcción del pórtico · 50,5 s / Apertura",
+  "uso": "Revisar paso por hoja izquierda",
+  "segundo": 50.5,
+  "tamano": "540×960",
+  "ruta": "references/imagenes/05_resultado_3d/P37d.jpg",
+  "sha256": "469ddce83e1f585e427820dced449d5053cf1f01b38dd932dee12991f27db6fe"
+ },
+ {
+  "id": "P38a",
+  "paginas": [
+   38
+  ],
+  "grupo": "05_resultado_3d",
+  "estado": "futuro",
+  "contenido": "Una vivienda en cada lote · 53 s / Vías",
+  "uso": "Verificar vías antes de casas",
+  "segundo": 53.0,
+  "tamano": "540×960",
+  "ruta": "references/imagenes/05_resultado_3d/P38a.jpg",
+  "sha256": "2c6213e10ca0d5d1ce21a4937b971bed1132c1d3d586784416b7fb647abc839a"
+ },
+ {
+  "id": "P38b",
+  "paginas": [
+   38
+  ],
+  "grupo": "05_resultado_3d",
+  "estado": "futuro",
+  "contenido": "Una vivienda en cada lote · 55,5 s / Primeras filas",
+  "uso": "Comprobar inicio en el acceso",
+  "segundo": 55.5,
+  "tamano": "540×960",
+  "ruta": "references/imagenes/05_resultado_3d/P38b.jpg",
+  "sha256": "2fe12fa5237d8622f74537b78876a481fd5ace4ec688307aedbd03a5692e855a"
+ },
+ {
+  "id": "P38c",
+  "paginas": [
+   38
+  ],
+  "grupo": "05_resultado_3d",
+  "estado": "futuro",
+  "contenido": "Una vivienda en cada lote · 58 s / Ensanche",
+  "uso": "Revisar crecimiento por franjas",
+  "segundo": 58.0,
+  "tamano": "540×960",
+  "ruta": "references/imagenes/05_resultado_3d/P38c.jpg",
+  "sha256": "4b424f0db183da6f247f728e01f975dd91ca8a57f655d35ed39277b9a097013e"
+ },
+ {
+  "id": "P38d",
+  "paginas": [
+   38
+  ],
+  "grupo": "05_resultado_3d",
+  "estado": "futuro",
+  "contenido": "Una vivienda en cada lote · 60 s / Conjunto",
+  "uso": "Contrastar ocupación y corredores",
+  "segundo": 60.0,
+  "tamano": "540×960",
+  "ruta": "references/imagenes/05_resultado_3d/P38d.jpg",
+  "sha256": "9e4926cdf9e03e742bfa359af78081a75a4714de772ff1bf53943a02b4f9b76e"
+ },
+ {
+  "id": "P39a",
+  "paginas": [
+   39
+  ],
+  "grupo": "05_resultado_3d",
+  "estado": "futuro",
+  "contenido": "Calles, fachadas y parque · 63 s / Adoquines",
+  "uso": "Comparar textura a ras de calle",
+  "segundo": 63.0,
+  "tamano": "540×960",
+  "ruta": "references/imagenes/05_resultado_3d/P39a.jpg",
+  "sha256": "ced9d12cc3da142f0f17b07f6f82ba34f131f5094b47f1e0c619613b9f9fbcab"
+ },
+ {
+  "id": "P39b",
+  "paginas": [
+   39
+  ],
+  "grupo": "05_resultado_3d",
+  "estado": "futuro",
+  "contenido": "Calles, fachadas y parque · 69 s / Viviendas",
+  "uso": "Revisar balcones y cubiertas",
+  "segundo": 69.0,
+  "tamano": "540×960",
+  "ruta": "references/imagenes/05_resultado_3d/P39b.jpg",
+  "sha256": "0021373a477d46cb8c9b08f8d926487678616f5700e4684cc714e7801f5d869d"
+ },
+ {
+  "id": "P39c",
+  "paginas": [
+   39
+  ],
+  "grupo": "05_resultado_3d",
+  "estado": "futuro",
+  "contenido": "Calles, fachadas y parque · 74 s / Parque infantil",
+  "uso": "Contrastar juegos y senderos",
+  "segundo": 74.0,
+  "tamano": "540×960",
+  "ruta": "references/imagenes/05_resultado_3d/P39c.jpg",
+  "sha256": "71102dd1405932194f52a293bcc7cbd9dbcc87e3c240571fc054e8b2d1ed9a1e"
+ },
+ {
+  "id": "P39d",
+  "paginas": [
+   39
+  ],
+  "grupo": "05_resultado_3d",
+  "estado": "futuro",
+  "contenido": "Calles, fachadas y parque · 84 s / Vista final",
+  "uso": "Comparar contorno urbanizado",
+  "segundo": 84.0,
+  "tamano": "540×960",
+  "ruta": "references/imagenes/05_resultado_3d/P39d.jpg",
+  "sha256": "034fb3cdedb31c0f2ab5fca6d441d5c81dc113955d5d806e4f284385fe07ab60"
+ },
+ {
+  "id": "P44",
+  "paginas": [
+   44
+  ],
+  "grupo": "05_resultado_3d",
+  "estado": "modelo",
+  "contenido": "Acabado final y variantes de entrega",
+  "uso": "Comparar tipografía y acabado del montaje",
+  "segundo": null,
+  "tamano": "1080×960",
+  "ruta": "references/imagenes/05_resultado_3d/P44.jpg",
+  "sha256": "f52102b089dde5f1e5e7edfda159f763ed1493682e899e2fc1ef04c62241dfd3"
+ }
+]
